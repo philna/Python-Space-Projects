@@ -1,0 +1,5 @@
+sparse.bin
+medium.bin
+native.bin
+__pycache__/
+.venv/
